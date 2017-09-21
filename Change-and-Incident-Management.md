@@ -1,1 +1,1 @@
-Web application for companies, so they can track changes and incidents which occur in company. Application is very light-weight and easy to use, Angular 4 and ASP.NET are used for front-end and back-end.
+Web application for companies, so they can track changes and incidents which occur in the company. Application is very light-weight and easy to use, Angular 4 and ASP.NET are used for the front-end and back-end.
